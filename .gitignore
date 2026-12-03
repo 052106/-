@@ -1,0 +1,15 @@
+# 系统与缓存
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 原始数据（不随仓库分发）
+体育机构数年度数据.csv
+data/
+
+# 导出物
+*.log
